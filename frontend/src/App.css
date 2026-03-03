@@ -1,0 +1,264 @@
+/* ============================= */
+/* GLOBAL RESET */
+/* ============================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #212A31;
+  color: #D3D9D4;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================= */
+/* LAYOUT */
+/* ============================= */
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+
+.sidebar {
+  width: 240px;
+  background-color: #212A31;
+  padding-top: 40px;
+  border-right: 1px solid #2E3944;
+}
+
+.sidebar a {
+  display: block;
+  padding: 14px 24px;
+  color: #748D92;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.sidebar a:hover {
+  background-color: #2E3944;
+  color: #D3D9D4;
+}
+
+.sidebar a.active {
+  color: #124E66;
+  font-weight: 600;
+}
+
+/* ============================= */
+/* MAIN CONTENT */
+/* ============================= */
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+
+.navbar {
+  background-color: #2E3944;
+  padding: 18px 30px;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #124E66;
+}
+
+/* ============================= */
+/* HEADINGS */
+/* ============================= */
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+h2 {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* ============================= */
+/* CARDS */
+/* ============================= */
+
+.card {
+  background-color: #2E3944;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  margin-bottom: 30px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ============================= */
+/* GRID LAYOUT */
+/* ============================= */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* ============================= */
+/* INPUT FIELDS */
+/* ============================= */
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #748D92;
+  background-color: #212A31;
+  color: #D3D9D4;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #124E66;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+
+button {
+  background-color: #124E66;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #0f3f53;
+}
+
+/* ============================= */
+/* RISK BADGES */
+/* ============================= */
+
+.risk-low {
+  background-color: #748D92;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.risk-medium {
+  background-color: #124E66;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.risk-high {
+  background-color: #8B1E3F;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* ============================= */
+/* TABLES */
+/* ============================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #124E66;
+  padding: 12px;
+  text-align: left;
+  font-weight: 500;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #2E3944;
+}
+
+tr:hover {
+  background-color: #2E3944;
+}
+
+/* ============================= */
+/* SCROLLBAR */
+/* ============================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #212A31;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #124E66;
+  border-radius: 4px;
+}
+
+/* ============================= */
+/* CHART CONTAINERS */
+/* ============================= */
+
+.chart-container {
+  background-color: #2E3944;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ============================= */
+/* ANIMATION */
+/* ============================= */
+
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
